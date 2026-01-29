@@ -2,7 +2,7 @@ import streamlit as st
 
 st.set_page_config(page_title="Login App")
 
-st.title("Hello Streamlit 👋")
+st.title("Hello There👋")
 
 # Dummy user credentials
 USER_CREDENTIALS = {
